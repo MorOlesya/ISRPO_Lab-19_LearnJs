@@ -52,3 +52,66 @@ for (let i = 1; i <= 4; i++){
     }
     console.log(str1);
 }
+
+function sum(a, b){
+    return a + b;
+}
+
+function multiply(a, b){
+    return a * b
+}
+console.log(multiply(19, 11));
+
+function sayHello(name){
+    console.log(`Hello, ${name}!`)
+}
+sayHello("Olesya");
+
+function printInfo(name, age){
+    console.log(`Name: ${name}`);
+    console.log(`Age: ${age}`);
+}
+printInfo("Olesya", 19);
+
+function greet(name = "Гость"){
+    console.log("Привет, " + name);
+}
+greet();
+greet("Маша");
+
+function calculateDiscount(price, percent = 10){
+    return price + price * percent / 100
+}
+console.log(calculateDiscount(100, 5));
+console.log(calculateDiscount(100));
+
+const add = function (a, b){
+    return a + b;
+};
+console.log(add(2, 3));
+
+function makeCounter(){
+    let count = 0;
+    return function () {
+        count++;
+        return count;
+    };
+}
+const counter = makeCounter();
+console.log(counter());
+console.log(counter());
+console.log(counter());
+
+function sumFunc(a, b){
+    return a + b;
+}
+const sumFunc2 = (a, b) => a + b;
+const double = x => x * 2;
+const sumFunc3 = (a, b) => a + b;
+const sayGreeting = () => console.log("Hello");
+const square = x => x * x;
+const calculate = (a, b) => {
+    let result = a + b;
+    return result * 2;
+}
+
