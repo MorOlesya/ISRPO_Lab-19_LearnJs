@@ -115,3 +115,51 @@ const calculate = (a, b) => {
     return result * 2;
 }
 
+let numbersArr = [1, 2, 3, 4, 5];
+console.log(numbersArr);
+console.log(numbersArr[0]);
+console.log(numbersArr[1]);
+
+let colors = [
+    "Red",
+    "Yellow",
+    "White"
+];
+console.log(colors[0], colors[2]);
+colors[1] = "Orange";
+colors.forEach(color => {
+    console.log(color);
+});
+
+console.log(numbersArr.length);
+numbersArr.push(10);
+console.log(numbersArr);
+numbersArr.pop();
+console.log(numbersArr);
+
+let students = [];
+students.push("Маша");
+students.push("Вика");
+students.push("Олеся");
+students.pop();
+console.log(students);
+
+let number2 = [10, 20, 30];
+for (let i = 0; i < number2.length; i++){
+    console.log(number2[i]);
+}
+for (let value of number2){
+    console.log(value);
+}
+
+let mixedArray = [1, "Text", true, 3.14];
+console.log(mixedArray);
+
+console.log(numbersArr.includes(1));
+console.log(numbersArr.indexOf(2));
+// console.log(fruits.includes("яблоко"));
+// console.log(fruits.includes("манго"));
+
+let city = ["Volgograd", "Moscow"];
+if (city.includes("Moscow")) console.log(city.indexOf("Moscow"));
+
